@@ -1,0 +1,13 @@
+h1 {text-align:center; text-decoration:underline}
+h2 {font-family:garamond; font-style:italic; font-weight:bold;background-color:#BDB76B;}
+p {font-family:comic sans ms; font-size:20px}
+.Verdana {font-family:Verdana}
+.Lucida {font-family:Lucida Handwriting}
+body {background-color:#FAF0BE	}
+.myheading {color:#3D2B1F;font-family:forte}
+
+div {background-color:Aquamarine; border: 5px solid gray; 
+     box-shadow: 10px 10px black; margin:25px;
+     text-align:justify;padding:10px;margin: auto; }
+
+
